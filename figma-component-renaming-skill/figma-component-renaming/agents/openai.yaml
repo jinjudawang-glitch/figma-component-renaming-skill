@@ -1,0 +1,3 @@
+display_name: Figma Component Renaming
+short_description: Clean Figma component names for AI reuse
+default_prompt: Use this skill to rename, normalize, and locally take over messy Figma components into a stable code-style component system.
